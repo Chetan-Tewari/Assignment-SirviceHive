@@ -1,0 +1,17 @@
+# Core LangChain and LangGraph
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-google-genai>=0.0.6
+langchain-anthropic>=0.1.0
+langgraph>=0.0.20
+langchain-community>=0.0.20
+
+# Vector Store and Embeddings
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+
+# Utilities
+python-dotenv>=1.0.0
+
+# PDF extraction (for setup)
+PyPDF2>=3.0.1
